@@ -22,8 +22,6 @@ function parmezani_home_defaults(): array {
 			'card_one_image'         => 'assets/images/projects/screenshots/camel-club-screenshot.jpg',
 			'card_two_image'         => 'assets/images/projects/screenshots/manchester-screenshot.jpg',
 			'card_three_image'       => 'assets/images/projects/screenshots/soap-screenshot.jpg',
-			'stamp_number'           => '07',
-			'stamp_label'            => 'sites',
 		),
 		'marquee_items'     => array(
 			array( 'text' => 'WordPress' ),
@@ -36,62 +34,34 @@ function parmezani_home_defaults(): array {
 			array( 'text' => 'Design Fidelity' ),
 		),
 		'about'             => array(
-			'kicker'     => 'How I Work',
-			'heading'    => 'Design-led websites built with polish, motion, and systems that last beyond launch.',
+			'heading'    => "How I build\nwebsites and software.",
 			'paragraphs' => array(
-				array( 'text' => 'I build marketing sites where the design matters: the kind that need to feel polished, move well, and still be easy to manage after launch.' ),
-				array( 'text' => 'My strength is translating ambitious creative direction into reliable front-end systems: responsive layouts, WordPress templates, ACF architecture, motion details, and the small execution choices that make a site feel premium instead of merely finished.' ),
-				array( 'text' => 'I use modern AI coding tools as part of my development workflow to move faster through implementation, review more options, and catch issues earlier, while keeping the final decisions grounded in senior front-end judgment.' ),
-			),
-			'stats'      => array(
-				array(
-					'value' => '10+',
-					'label' => 'years building digital products and web systems',
-				),
-				array(
-					'value' => '07',
-					'label' => 'selected premium marketing sites',
-				),
-				array(
-					'value' => 'AI + senior craft',
-					'label' => 'faster builds with sharper review and stronger execution',
-				),
+				array( 'text' => 'You’ll work directly with me from the first conversation through launch. I’ll share working builds early so you can give feedback while changes are still easy, and I’ll flag anything that could affect scope or timing. At handoff, your team gets the code and documentation to maintain the project and make updates.' ),
 			),
 		),
 		'capabilities'      => array(
-			'kicker'  => 'Capabilities',
-			'heading' => 'The front-end craft behind polished marketing sites.',
-			'items'   => array(
+			'items' => array(
 				array(
-					'text'        => 'Design-to-code implementation',
-					'description' => 'Faithful translation of ambitious creative direction into responsive, production-ready UI.',
+					'text'        => 'Start with the task',
+					'description' => 'I map what people need to do, whether they\'re booking a room, publishing a listing, or managing a lead.',
 				),
 				array(
-					'text'        => 'Theme development',
-					'description' => 'Custom templates, structured components, and durable front-end systems for brand sites.',
+					'text'        => 'Build one flow end to end',
+					'description' => 'I connect the interface and the data early so I can try the whole flow before adding more features.',
 				),
 				array(
-					'text'        => 'ACF content architecture',
-					'description' => 'Flexible editing models that keep polished pages manageable after launch.',
+					'text'        => 'Test what can go wrong',
+					'description' => 'I check small screens, empty states, and failed requests before handing the work over.',
 				),
 				array(
-					'text'        => 'AI-assisted development workflow',
-					'description' => 'Modern coding tools used with senior review to speed builds and sharpen execution.',
-				),
-				array(
-					'text'        => 'GSAP motion systems',
-					'description' => 'Purposeful reveal, scroll, and interaction details that make pages feel premium.',
-				),
-				array(
-					'text'        => 'Performance and maintainability',
-					'description' => 'Responsive testing, tuning passes, and handoff details built for real content teams.',
+					'text'        => 'Make the handoff easy',
+					'description' => 'I set up content controls for editors and document how to run and maintain the project.',
 				),
 			),
 		),
 		'contact'           => array(
 			'image'     => 'assets/images/projects/screenshots/albatross-screenshot.jpg',
 			'image_alt' => 'Hotel Albatross 1881 website screenshot',
-			'kicker'    => 'Contact',
 			'heading'   => 'Need a polished site built right? Let\'s talk about the next launch.',
 			'links'     => array(
 				array(

@@ -6727,7 +6727,6 @@
     });
     gsapWithCSS.utils.toArray("[data-reveal]").forEach((element) => {
       if (element.classList.contains("site-header")) return;
-      if (element.classList.contains("capability-list")) return;
       gsapWithCSS.from(element, {
         y: 46,
         opacity: 0,
@@ -6738,26 +6737,6 @@
           start: "top 84%"
         }
       });
-    });
-    gsapWithCSS.from(".capability-list", {
-      y: 52,
-      opacity: 0,
-      duration: 1.1,
-      ease: "power3.out",
-      scrollTrigger: {
-        trigger: ".capability-list",
-        start: "top 84%"
-      }
-    });
-    gsapWithCSS.from(".capability-card", {
-      opacity: 0,
-      duration: 0.8,
-      ease: "power2.out",
-      stagger: 0.08,
-      scrollTrigger: {
-        trigger: ".capability-list",
-        start: "top 84%"
-      }
     });
     gsapWithCSS.to(".hero-card--one", {
       yPercent: -8,

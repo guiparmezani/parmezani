@@ -85,6 +85,8 @@ group_parmezani_theme_settings.json     Global theme settings fields
 ui_options_page_69fb5aed8cc7f.json      Theme Options page
 ```
 
+After deploying an updated field group JSON file, review the changes under **ACF > Field Groups**, then use **Sync** for that group to update the WordPress database copy.
+
 Global settings are edited in WordPress at:
 
 ```txt
@@ -103,6 +105,8 @@ The CMS default theme controls first load only. If a visitor uses the theme togg
 
 Most homepage content is editable through ACF on the `Home` page. Defaults remain in PHP so the template has a complete fallback if ACF values are empty.
 
+The **About** tab contains the About heading and introduction, plus the **How I Work** list. In the heading, use a line break before the text you want to appear in italic on its own line.
+
 Project images are website screenshots, not standalone client photography. The tracked fallback assets are in:
 
 ```txt
@@ -110,6 +114,8 @@ wp-content/themes/parmezani/assets/images/projects/screenshots/
 ```
 
 The local WordPress Media Library also has imported copies assigned to the Home page ACF image fields. Those media-library assignments live in the local database/uploads and are not fully represented by git.
+
+To publish local CMS edits, sync the Home page ACF values and any newly referenced uploads as part of the release. Match existing media on production and resolve new attachment IDs before saving the image fields.
 
 ## Vultr VPS Deployment
 

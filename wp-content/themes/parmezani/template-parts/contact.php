@@ -14,7 +14,6 @@ $contact_image = parmezani_image_data( $contact['image'] ?? '', $defaults['conta
 		<img src="<?php echo esc_url( $contact_image['src'] ); ?>" alt="<?php echo esc_attr( $contact_image['alt'] ); ?>">
 	</div>
 	<div class="contact__copy" data-reveal>
-		<p class="section-kicker"><?php echo esc_html( parmezani_text_value( $contact['kicker'] ?? '', $defaults['contact']['kicker'] ) ); ?></p>
 		<h2 id="contact-title"><?php echo esc_html( parmezani_text_value( $contact['heading'] ?? '', $defaults['contact']['heading'] ) ); ?></h2>
 		<?php foreach ( parmezani_rows_value( $contact['links'] ?? array(), $defaults['contact']['links'] ) as $link ) : ?>
 			<?php

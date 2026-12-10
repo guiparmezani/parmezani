@@ -9,7 +9,6 @@ $projects = parmezani_projects();
 ?>
 <section class="work section-pad" id="work" aria-labelledby="work-title">
 	<div class="section-head" data-reveal>
-		<p class="section-kicker"><?php esc_html_e( 'Selected Work', 'parmezani' ); ?></p>
 		<h2 id="work-title"><?php esc_html_e( 'Selected builds for business, hospitality, lifestyle, entertainment, art, and residential brands.', 'parmezani' ); ?></h2>
 	</div>
 
@@ -24,10 +23,8 @@ $projects = parmezani_projects();
 						</div>
 					</div>
 					<div class="project__body">
-						<p class="project__number"><?php echo esc_html( $project['number'] ); ?></p>
 						<h3><?php echo esc_html( $project['title'] ); ?></h3>
 						<p><?php echo esc_html( $project['summary'] ); ?></p>
-						<span class="project__meta"><?php echo esc_html( $project['meta'] ); ?></span>
 						<dl class="project__credits" aria-label="<?php echo esc_attr( sprintf( __( '%s credits', 'parmezani' ), $project['title'] ) ); ?>">
 							<div>
 								<dt><?php esc_html_e( 'Creative Director', 'parmezani' ); ?></dt>

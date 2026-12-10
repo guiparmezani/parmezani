@@ -36,9 +36,5 @@ $card_three_image = parmezani_image_data( $hero['card_three_image'] ?? '', $defa
 		<figure class="hero-card hero-card--three">
 			<img src="<?php echo esc_url( $card_three_image['src'] ); ?>" alt="">
 		</figure>
-		<div class="hero__stamp">
-			<span><?php echo esc_html( parmezani_text_value( $hero['stamp_number'] ?? '', $defaults['hero']['stamp_number'] ) ); ?></span>
-			<small><?php echo esc_html( parmezani_text_value( $hero['stamp_label'] ?? '', $defaults['hero']['stamp_label'] ) ); ?></small>
-		</div>
 	</div>
 </section>
